@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Моя Деревня</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <h1>🏰 Моя Деревня</h1>
+    <div class="resources">
+      <p>💰 Золото: <span id="gold">100</span></p>
+      <p>🧪 Эликсир: <span id="elixir">50</span></p>
+      <p>👥 Население: <span id="population">5</span>/20</p>
+    </div>
+
+    <div class="village">
+      <div class="building" onclick="collectGold()">⛏️ Шахта (+1)</div>
+      <div class="building">🏠 Дом</div>
+      <div class="building" onclick="trainArcher()">🏹 Казарма (нанять лучника: 20💰)</div>
+      <div class="building">🛡️ Стена</div>
+    </div>
+
+    <div class="army">
+      <h2>Ваша армия</h2>
+      <p>Лучники: <span id="archers">0</span></p>
+      <button onclick="attack()">⚔️ Атаковать врага!</button>
+      <p id="battle-result"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background: #8b7d6b;
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+#app {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: #ffd700;
+  text-shadow: 2px 2px 4px #000;
+}
+
+.resources {
+  background: #5d4037;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.village {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.building {
+  background: #6d4c41;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.building:hover {
+  background: #4e342e;
+}
+
+.army {
+  background: #333;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+button {
+  background: #f44336;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #d32f2f;
+}
